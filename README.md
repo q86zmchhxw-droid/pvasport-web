@@ -3,15 +3,16 @@
 Sitio estático de PVA SPORT (streaming deportivo de fútbol amateur, Viña del Mar), listo para GitHub Pages.
 
 ## Estructura
-- `index.html`: todo el sitio (estilos, contenido y script).
-- `img/`: logos (versión negra, blanca, completa) y favicon.
+- `index.html`: diseño del sitio. Lee su contenido desde `config.json`.
+- `config.json`: todos los textos, planes, partidos, auspiciadores y datos de contacto.
+- `admin.html`: panel de control privado para editar `config.json` desde el navegador.
+- `img/`: logos y favicon. Los logos de auspiciadores subidos desde el panel quedan en `img/auspiciadores/`.
 
-## Actualizar contenido
-Edita el bloque `CONFIG` al final de `index.html`:
-- `youtubeCanal`: link al canal de YouTube.
-- `videoDestacado`: ID del video o transmisión a mostrar.
-- `partidos`: próximas transmisiones (`fecha`, `hora`, `local`, `visita`, `lugar`, `torneo`, `estado`).
-- `auspiciadores`: marcas con `nombre`, `logo` y `url`.
+## Panel de control
+Entra a `/admin.html` con una llave de GitHub (fine-grained token) creada por el dueño del repositorio,
+con acceso solo a `pvasport-web` y permiso **Contents: Read and write**. El panel verifica que la llave
+pertenezca a la cuenta dueña del sitio. Cada guardado queda como un commit, así que cualquier cambio se
+puede revertir desde el historial de GitHub.
 
 ## Paleta (tomada del logo)
 | Color | Hex |

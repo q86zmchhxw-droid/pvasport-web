@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /pvasport-web/admin.html
+Disallow: /admin.html
